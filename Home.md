@@ -2,6 +2,12 @@ Welcome to the compiler-test wiki!
 
 This project is a very small framework written in java you can make a compiler with it!
 
-edit Sample.java file, Main.java and SyntaxTree.java to make your compiler
+edit `Sample.java` file, `Main.java` and `SyntaxTree.java` to make your compiler
 
-you can view javaDoc folder
+in Sample.java and in initLexer function you get a lever object and you must to init and add configs for this object
+
+after lexing the code function `afterLex(Parser)` runs. in this function you have inited parser with sexed code
+
+in `parse` you must to parse code uses `parser.on()` function
+
+and `afterParse()` function runs after parse the code in the sample we run the code in this function
