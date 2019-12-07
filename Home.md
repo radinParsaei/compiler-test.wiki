@@ -1,4 +1,4 @@
-Welcome to the compiler-test wiki!
+## Welcome to the compiler-test wiki!
 
 This project is a very small framework written in java you can make a compiler with it!
 
@@ -11,3 +11,4 @@ after lexing the code function `afterLex(Parser)` runs. in this function you hav
 in `parse` you must to parse code uses `parser.on()` function
 
 and `afterParse()` function runs after parse the code in the sample we run the code in this function
+
